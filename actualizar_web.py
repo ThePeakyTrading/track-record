@@ -4,8 +4,8 @@ import MetaTrader5 as mt5
 import json
 from datetime import datetime
 
-# 1. DEFINIR DÍA CERO (31 de Octubre de 2026)
-fecha_inicio = datetime(2026, 10, 30)
+# 1. DEFINIR DÍA CERO (1 de Enero de 2027)
+fecha_inicio = datetime(2027, 1, 1)
 start_time_ms = int(fecha_inicio.timestamp() * 1000)
 
 print("Iniciando Motor Quant...")
